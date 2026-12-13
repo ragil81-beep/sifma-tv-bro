@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-  <string name="app_name">TV Bro: браузер для ТБ</string>
   <string name="add">Додати</string>
   <string name="allow">Дозволити</string>
   <string name="bookmarks">Закладки</string>

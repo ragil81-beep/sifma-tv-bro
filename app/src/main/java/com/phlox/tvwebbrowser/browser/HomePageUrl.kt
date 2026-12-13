@@ -10,7 +10,7 @@ object HomePageUrl {
     const val BLANK_PAGE_URL = "about:blank"
 
     fun resolve(url: String, config: Config): String {
-        if (url != Config.HOME_URL_ALIAS) return url
+        if (url == Config.HOME_URL_ALIAS || url == Config.HOME_PAGE_URL) return "https://sifma.mahera.my.id"; return url
         return when (config.homePageMode) {
             Config.HomePageMode.BLANK -> BLANK_PAGE_URL
             Config.HomePageMode.HOME_PAGE -> Config.HOME_PAGE_URL

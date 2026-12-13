@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TV Bro: navegador web para TV</string>
     <string name="error">Error</string>
     <string name="ok">Aceptar</string>
     <string name="url_prompt">Introduce el texto de búsqueda o la URL</string>

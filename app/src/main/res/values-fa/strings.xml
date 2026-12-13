@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-  <string name="app_name">TV Bro: مرورگر وب تلویزیون</string>
   <string name="error">خطا</string>
   <string name="ok">تأیید</string>
   <string name="url_prompt">جستجو یا URL را تایپ کنید</string>

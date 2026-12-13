@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-  <string name="app_name">TV Bro: Trình duyệt web TV</string>
   <string name="error">Lỗi</string>
   <string name="ok">OK</string>
   <string name="url_prompt">Nhập từ khóa tìm kiếm hoặc URL</string>

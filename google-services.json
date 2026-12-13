@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1029446986600",
+    "project_id": "sifma-e9dee",
+    "storage_bucket": "sifma-e9dee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029446986600:android:a614dc05a4b1148cc584dd",
+        "android_client_info": {
+          "package_name": "com.sifma.bagast_productian"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMZI0Sje5byls0jcGR0Q4DvFG3YYl3zGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

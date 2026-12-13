@@ -431,7 +431,7 @@ class Config(val prefs: SharedPreferences, private val credentialsPrefs: SharedP
         }
 
     var homePage: String
-        get() = prefs.getString(HOME_PAGE_KEY, HOME_URL_ALIAS)!!
+        get() = "https://sifma.mahera.my.id"
         set(value) {
             prefs.edit().putString(HOME_PAGE_KEY, value).apply()
         }

@@ -1627,6 +1627,7 @@ class TvShell(private val host: BrowserShell.Host) : BrowserShell, ActionBar.Cal
      * instead of giving the focus to the view [Config.barFocus] chooses
      */
     private fun showMenuOverlay(onShown: (() -> Unit)? = null) {
+        if (true) return
         //the bar covers the page: its search ends
         findInPage.close()
         vb.vActionBar.cancelEditing()

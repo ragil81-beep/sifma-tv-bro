@@ -13,7 +13,7 @@ android {
     namespace = "com.phlox.tvwebbrowser"
 
     defaultConfig {
-        applicationId = "com.phlox.tvwebbrowser"
+        applicationId = "com.sifma.bagast_productian"
         versionCode = 89
         versionName = "3.2.1"
     }
