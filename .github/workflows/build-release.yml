@@ -5,6 +5,10 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+env:
+  JAVA_TOOL_OPTIONS: "-Xmx6144m -XX:MaxMetaspaceSize=2048m -XX:+UseG1GC"
+  GRADLE_OPTS: "-Xmx6144m -XX:MaxMetaspaceSize=2048m -Dorg.gradle.daemon=false -Dkotlin.compiler.execution.strategy=in-process"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -32,7 +36,7 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: ./gradlew assembleGenericGeckoExcludedRelease --no-daemon
+        run: ./gradlew assembleGenericGeckoExcludedRelease --no-daemon --max-workers=2
 
       - name: Upload Release APK
         uses: actions/upload-artifact@v4
